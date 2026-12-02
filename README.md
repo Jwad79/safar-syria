@@ -1,7 +1,20 @@
 # SAFAR — Syrien entdecken
 
-Eine responsive, interaktive Buchungswebsite als Schulprojekt-Demo von Benni & Yehea.
+Eine responsive, interaktive Buchungswebsite als Schulprojekt von Benni & Yehea.
 
-Alle Reisen, Hotels, Preise und Verfügbarkeiten sind fiktive Beispieldaten. Die Website verarbeitet keine echten Buchungen oder Zahlungen.
+## Lokal öffnen
 
-Öffne `index.html` in einem aktuellen Browser; ein Build-Schritt ist nicht erforderlich.
+Öffne `index.html` in einem aktuellen Browser. Die Website ist statisch und benötigt keinen Build-Schritt.
+
+## Funktionen
+
+- Reisesuche mit Ziel, Reisestil, Anreisedatum und Personenzahl
+- Kuratierte Beispielreisen, zwölf Destinationen und acht Aktivitätsideen
+- Beispielhotels mit Preisen, Zimmerkontingent und Datumsfenstern
+- Buchungsdemo mit Hotelwahl, dynamischer Preisübersicht und simuliertem Checkout
+- Lokale Merkliste im Browser
+- Vierminütiges Film-Storyboard
+
+## Schulprojekt-Demo
+
+Alle Angebote, Preise, Unterkünfte, Daten und Verfügbarkeiten sind fiktive Beispieldaten. Die Website nimmt keine echten Buchungen oder Zahlungen entgegen. Für reale Reisen bitte die verlinkten offiziellen Reisehinweise prüfen.
